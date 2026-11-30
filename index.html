@@ -5,13 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ATRION | Automóveis Premium</title>
     <link rel="stylesheet" href="css/style.css">
+    
 </head>
 <body>
 
     <!-- MENU -->
     <header class="cabecalho">
         <a href="#inicio" class="logo">
-            <img src="https://chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNmE3YzYzNjllZjBjODE5MTk5MTk3OTNiMDEwN2Q3MWM6ZmlsZV8wMDAwMDAwMDhmZWM4MjBlYTFkNDVlYmU2Yjg4Yjg4YSIsImdpem1vX2lkIjpudWxsLCJ3aWQiOm51bGwsIm9pZCI6bnVsbCwic2lkIjpudWxsLCJjcyI6bnVsbCwiZm4iOm51bGwsImNkIjpudWxsLCJ0cyI6IjIwNzY2IiwicCI6InB5aSIsImNpZCI6IjEiLCJzaWciOiJlYjdkNWViZmQ3MmJiZjVhZWNmMmIxY2Q0ZGMzNzQ5NjQzZWI1ZmMzMzVlNjU0MzFmMDljYWZiZWI5NGZiZGMxIiwidiI6IjAiLCJjZG4iOm51bGwsImNwIjpudWxsLCJtYSI6bnVsbH0=" alt="ATRION">
+            <img src="images/logo.png" alt="">
+            <span>ATRION</span>
         </a>
 
         <button class="menu-toggle" id="menuToggle">☰</button>
@@ -30,7 +32,12 @@
         <!-- PÁGINA 1: INÍCIO -->
         <section class="pagina inicio" id="inicio">
 
-            <div class="imagem-principal"></div>
+            <div class="imagem-principal">
+                <video autoplay muted loop playsinline poster="images/inicio.png"
+                    aria-hidden="true">
+                    <source src="images/video_inicio.mp4" type="video/mp4">
+                </video>
+            </div>
 
             <div class="conteudo-inicio">
                 <p class="subtitulo">DESIGN • TECNOLOGIA • PERFORMANCE</p>
@@ -39,18 +46,12 @@
 
                 <h2>
                     A engenharia da performance
-                    ao seu alcance.
+                    <span>ao seu alcance.</span>
                 </h2>
 
                 <a href="#veiculos" class="botao">
                     CONHEÇA NOSSOS MODELOS ↗
                 </a>
-            </div>
-            
-            <div class="video">
-                <video autoplay muted loop >
-                    <source src="./videos/carro.mp4" type="video/mp4">
-                </video>
             </div>
 
             <div class="rodape-hero">
@@ -74,41 +75,41 @@
 
                 <article class="card-carro" data-modelo="a1">
                     <button class="abrir-carro">
-                        <img src="assets/atrion-sedan.png" alt="ATRION A1">
+                        <img src="images/atrion a1.png" alt="ATRION A1">
 
                         <span class="categoria">ELÉTRICO • LUXO</span>
 
                         <h3>ATRION A1</h3>
                         <p>Sedã elétrico</p>
 
-                        <strong>A partir de R$ 289.900*</strong>
+                        <strong>A partir de R$ 650.900*</strong>
                         <span class="seta">↗</span>
                     </button>
                 </article>
 
-                <article class="card-carro" data-modelo="s9">
+                <article class="card-carro" data-modelo="s10">
                     <button class="abrir-carro">
-                        <img src="assets/atrion-esportivo.png" alt="ATRION S9">
+                        <img src="images/atrion_preto_fr.jpeg" alt="ATRION S10">
 
                         <span class="categoria">PERFORMANCE • ESPORTIVO</span>
 
-                        <h3>ATRION S9</h3>
+                        <h3>ATRION S10</h3>
                         <p>Cupê esportivo</p>
 
-                        <strong>A partir de R$ 419.900*</strong>
+                        <strong>A partir de R$ 890.900*</strong>
                         <span class="seta">↗</span>
                     </button>
                 </article>
 
-                <article class="card-carro conceito">
-                    <div class="conceito-imagem">
-                        <span>ATRION</span>
-                        <h3>COMING NEXT</h3>
-                    </div>
+                <article class="card-carro conceito" data-modelo="xs">
+                    <button class="abrir-carro" type="button">
+                        <img src="images/atrion_cmg.png" alt="ATRION XS">
 
-                    <h3>ATRION X</h3>
-                    <p>O próximo capítulo</p>
-                    <strong>Em breve</strong>
+                        <span class="categoria">CONCEITO • ELÉTRICO</span>
+                        <h3>ATRION XS</h3>
+                        <p>Hatchback elétrico • 320 cv</p>
+                        <strong>A partir de R$ 440.900*</strong>
+                    </button>
                 </article>
 
             </div>
@@ -117,42 +118,55 @@
                 *Preços ilustrativos para demonstração do projeto.
             </p>
 
-            <div class="grade-carros">
+            <div class="titulo-galeria">
+                <p>VISTAS EXCLUSIVAS</p>
+                <h3>Conheça cada modelo em detalhes.</h3>
+            </div>
 
-                <article class="card-carro" data-modelo="a1">
+            <div class="grade-carros galeria-modelos">
+                <article class="card-carro" data-modelo="a3">
                     <button class="abrir-carro">
-                        <img src="assets/atrion-sedan.png" alt="ATRION A1">
-
+                        <img src="images/atrion_br.jpeg" alt="ATRION A3">
                         <span class="categoria">ELÉTRICO • LUXO</span>
-
-                        <h3>ATRION A1</h3>
+                        <h3>ATRION A3</h3>
                         <p>Sedã elétrico</p>
-
-                        <strong>A partir de R$ 289.900*</strong>
+                        <strong>A partir de R$ 440.000*</strong>
                         <span class="seta">↗</span>
                     </button>
                 </article>
-            <div class="grade-carros">
 
-<article class="card-carro" data-modelo="a1">
-          <button class="abrir-carro">
-            <img src="assets/atrion-sedan.png" alt="ATRION A1">
+                <article class="card-carro" data-modelo="s9">
+                    <button class="abrir-carro">
+                        <img src="images/atrion s9.png" alt="ATRION S9">
+                        <span class="categoria">PERFORMANCE • ESPORTIVO</span>
+                        <h3>ATRION S9</h3>
+                        <p>Cupê esportivo</p>
+                        <strong>A partir de R$ 550.900*</strong>
+                        <span class="seta">↗</span>
+                    </button>
+                </article>
 
-            <span class="categoria">ELÉTRICO • LUXO</span>
-
-            <h3>ATRION A1</h3>
-            <p>Sedã elétrico</p>
-
-            <strong>A partir de R$ 289.900*</strong>
-            <span class="seta">↗</span>
-          </button>
-        </article>
+                <article class="card-carro" data-modelo="x">
+                    <button class="abrir-carro" type="button">
+                        <img src="images/atrion_cinza.jpeg" alt="ATRION X">
+                        <span class="categoria">CONCEITO • ELÉTRICO</span>
+                        <h3>ATRION X</h3>
+                        <p>Hatchback elétrico • 500 cv</p>
+                        <strong>A partir de R$ 970.900*</strong>
+                    </button>
+                </article>
+            </div>
 
         </section>
 
 
         <!-- PÁGINA 3: SOBRE NÓS -->
         <section class="pagina sobre" id="sobre">
+
+            <video class="video-sobre" autoplay muted loop playsinline
+                aria-hidden="true">
+                <source src="images/atrion_A1.MP4" type="video/mp4">
+            </video>
 
             <div class="conteudo-sobre">
 
@@ -209,6 +223,11 @@
         <!-- PÁGINA 4: TEST DRIVE -->
         <section class="pagina test-drive" id="test-drive">
 
+            <video class="video-test-drive" autoplay muted loop playsinline
+                aria-hidden="true">
+                <source src="images/video_inicio.mp4" type="video/mp4">
+            </video>
+
             <div class="introducao-formulario">
 
                 <p class="subtitulo">SINTA A DIFERENÇA</p>
@@ -253,7 +272,11 @@
                 <select name="modelo" id="modeloSelecionado" required>
                     <option value="">Selecione um modelo</option>
                     <option>ATRION A1</option>
+                    <option>ATRION A3</option>
                     <option>ATRION S9</option>
+                    <option>ATRION S10</option>
+                    <option>ATRION X</option>
+                    <option>ATRION XS</option>
                 </select>
 
                 <div class="linha-formulario">
@@ -376,7 +399,21 @@
 
             <button class="fechar-modal" data-fechar>×</button>
 
-            <img id="imagemModal" src="" alt="">
+            <div class="galeria-modal">
+                <div class="carrossel-modal">
+                    <button class="controle-carrossel anterior" id="fotoAnterior"
+                        type="button" aria-label="Mídia anterior">‹</button>
+                    <img id="imagemModal" src="images/atrion a1.png" alt="">
+                    <video id="videoModal" controls autoplay muted playsinline
+                        preload="metadata" aria-label="Vídeo do modelo" hidden></video>
+                    <button class="controle-carrossel proxima" id="fotoProxima"
+                        type="button" aria-label="Próxima mídia">›</button>
+                    <span class="indicador-carrossel" id="indicadorCarrossel"
+                        aria-live="polite">1 / 2</span>
+                </div>
+                <div class="miniaturas-modal" id="miniaturasModal"
+                    aria-label="Selecionar mídia do veículo"></div>
+            </div>
 
             <div class="detalhes-modal">
 
@@ -385,6 +422,11 @@
                 <h2 id="nomeModal">ATRION</h2>
 
                 <p id="descricaoModal"></p>
+
+                <div class="preco-modal">
+                    <span>PREÇO SUGERIDO</span>
+                    <strong id="precoModal"></strong>
+                </div>
 
                 <div class="especificacoes">
 
@@ -404,11 +446,6 @@
                     </div>
 
                 </div>
-
-                <p class="aviso-galeria">
-                    Galeria interna e externa completa poderá
-                    ser adicionada na próxima etapa.
-                </p>
 
                 <a href="#test-drive" id="botaoModal" class="botao">
                     AGENDAR TEST DRIVE ↗
